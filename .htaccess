@@ -82,16 +82,16 @@ ErrorDocument 404 /404.html
 
     # Advertise llms.txt to AI agents via RFC 8288 Link header
     <FilesMatch "\.html$">
-        Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+        Header set Link '</llms.txt>; rel="describedby"; type="text/markdown"'
     </FilesMatch>
 
     # Vary on Accept for homepage content negotiation (HTML vs Markdown)
     <FilesMatch "^index\.html$">
-        Header append Vary "Accept"
+        Header merge Vary "Accept"
     </FilesMatch>
 
     <Files "llms.txt">
         Header set Content-Type "text/markdown; charset=utf-8"
-        Header append Vary "Accept"
+        Header merge Vary "Accept"
     </Files>
 </IfModule>
