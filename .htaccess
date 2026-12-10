@@ -21,6 +21,13 @@ ErrorDocument 404 /404.html
     RewriteRule ^ https://www.esseal.co.uk%{REQUEST_URI} [R=301,L]
 
     # --------------------------------------------------------
+    # 1b. AGENT CONTENT NEGOTIATION (Homepage Markdown)
+    # Serve llms.txt when an agent requests / with Accept: text/markdown
+    # --------------------------------------------------------
+    RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+    RewriteRule ^$ llms.txt [T=text/markdown,L]
+
+    # --------------------------------------------------------
     # 2. INDEX FILE REDIRECTS (prevent duplicate content)
     # --------------------------------------------------------
 
@@ -72,4 +79,19 @@ ErrorDocument 404 /404.html
     <FilesMatch "\.(js|css|woff2|webp|svg)$">
         Header set Cache-Control "max-age=31536000, public"
     </FilesMatch>
+
+    # Advertise llms.txt to AI agents via RFC 8288 Link header
+    <FilesMatch "\.html$">
+        Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+    </FilesMatch>
+
+    # Vary on Accept for homepage content negotiation (HTML vs Markdown)
+    <FilesMatch "^index\.html$">
+        Header append Vary "Accept"
+    </FilesMatch>
+
+    <Files "llms.txt">
+        Header set Content-Type "text/markdown; charset=utf-8"
+        Header append Vary "Accept"
+    </Files>
 </IfModule>

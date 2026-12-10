@@ -68,7 +68,7 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": ["Corporation", "ProfessionalService"],
+        "@type": ["Organization", "Corporation", "ProfessionalService"],
         "@id": "https://www.esseal.co.uk/#organization",
         "name": "Esseal",
         "legalName": "Esseal LTD",
@@ -88,6 +88,13 @@
           "https://www.linkedin.com/company/esseal",
           "https://github.com/esseal-dev"
         ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "url": "https://www.esseal.co.uk/contact",
+          "areaServed": "GB",
+          "availableLanguage": "English"
+        },
         "areaServed": [
           { "@type": "Country", "name": "United Kingdom" },
           { "@type": "AdministrativeArea", "name": "England" },
@@ -497,27 +504,31 @@
     <script>
       function initVanta() {
         var s = document.createElement("script");
-        s.src = "./three.r134.min.js";
+        s.src = "/three.r134.min.js";
         s.onload = function () {
           var v = document.createElement("script");
-          v.src = "./vanta.net.min.js";
+          v.src = "/vanta.net.min.js";
           v.onload = function () {
             if (typeof VANTA !== "undefined") {
-              VANTA.NET({
-                el: "#hero",
-                mouseControls: true,
-                touchControls: true,
-                gyroControls: false,
-                minHeight: 200.0,
-                minWidth: 200.0,
-                scale: 1.0,
-                scaleMobile: 1.0,
-                color: "#fa6220",
-                backgroundColor: "#000621",
-                points: 10.0,
-                maxDistance: 20.0,
-                spacing: 20.0,
-              });
+              try {
+                VANTA.NET({
+                  el: "#hero",
+                  mouseControls: true,
+                  touchControls: true,
+                  gyroControls: false,
+                  minHeight: 200.0,
+                  minWidth: 200.0,
+                  scale: 1.0,
+                  scaleMobile: 1.0,
+                  color: "#fa6220",
+                  backgroundColor: "#000621",
+                  points: 10.0,
+                  maxDistance: 20.0,
+                  spacing: 20.0,
+                });
+              } catch (e) {
+                // Gracefully fall back to solid navy hero when WebGL is unavailable
+              }
             }
           };
           document.body.appendChild(v);
