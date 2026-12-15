@@ -9,7 +9,7 @@
     <meta name="ICBM" content="51.5074, -0.1278" />
     <meta
       name="description"
-      content="High-performance open-source libraries (React Data Table, DatePicker - zero dependencies) & self-hosted enterprise systems built by senior engineers at Esseal."
+      content="High-performance open-source libraries (React Data Table, DatePicker, International Phone Input - zero dependencies) & self-hosted enterprise systems built by senior engineers at Esseal."
     />
 
     <meta
@@ -63,13 +63,20 @@
           {
             "@type": "SoftwareApplication",
             "position": 3,
+            "name": "Esseal Phone Input",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Any"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 4,
             "name": "Esseal Project Manager",
             "applicationCategory": "BusinessApplication",
             "operatingSystem": "Web"
           },
           {
             "@type": "SoftwareApplication",
-            "position": 4,
+            "position": 5,
             "name": "Esseal IMS",
             "applicationCategory": "BusinessApplication",
             "operatingSystem": "Web"
@@ -195,7 +202,7 @@
             </p>
           </div>
 
-          <div class="grid-2-col mt-4">
+          <div class="services-grid mt-4">
             <!-- Esseal Data Table -->
             <div class="service-card hover-glow product-card">
               <div class="card-icon">🗂️</div>
@@ -247,6 +254,50 @@
               <div class="card-footer">
                 <a href="/products/esseal-date-picker" class="btn-secondary"
                   >View Documentation & Code</a
+                >
+              </div>
+            </div>
+
+            <!-- Esseal Phone Input -->
+            <div class="service-card hover-glow product-card">
+              <div class="card-icon" style="color: var(--brand-orange)">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+              </div>
+              <h3>Esseal Phone Input</h3>
+              <p>
+                A lightweight, dependency-free Vanilla TypeScript international
+                phone input with a headless core, React and Web Component
+                wrappers, opt-in offline WebP/SVG flags, and an optional
+                libphonenumber-js adapter.
+              </p>
+              <ul
+                class="tech-list mb-4"
+                style="
+                  margin-top: 1rem;
+                  border-top: 1px solid var(--border-color);
+                  padding-top: 1rem;
+                "
+              >
+                <li><strong>Stack:</strong> Vanilla TS, React, Web Component</li>
+                <li><strong>Styling:</strong> Pure Vanilla CSS (--epi-*)</li>
+              </ul>
+              <div class="card-footer">
+                <a href="/products/esseal-phone-input" class="btn-secondary"
+                  >View Documentation &amp; Code</a
                 >
               </div>
             </div>

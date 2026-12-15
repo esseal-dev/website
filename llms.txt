@@ -1,6 +1,6 @@
 # Esseal
 
-> Esseal is a senior-led custom software engineering firm registered in England & Wales (No. 17026190), with offices in London (128 City Road, EC1V 2NX) and Lahore, Pakistan (114-A Gul E Daman Society). The firm specialises in full-stack development, rapid MVP creation, legacy codebase modernisation, and AI-generated app hardening for SMEs and enterprise clients. Every project is staffed exclusively by senior engineers with a minimum of 5 years of hands-on experience - no juniors, no handoffs. Esseal has delivered 38 projects across 7 years, maintaining an average client retention of 2+ years. Sectors served include construction, healthcare, logistics, e-commerce, events, and telecommunications.
+> Esseal is a senior-led custom software engineering firm registered in England & Wales (No. 17026190), with offices in London (128 City Road, EC1V 2NX) and Lahore, Pakistan (114-A Gul E Daman Society). The firm operates as a 22-person all-senior delivery team—led by 2 Managing Partners (Muhammad Talha Qureshi and Bilal Ahmed Rafiqi) alongside 8 senior developers, 4 senior mobile app developers, 3 senior QA engineers, 2 senior DevOps engineers, 1 senior designer, 1 senior content writer, and 1 senior SEO specialist. Esseal specialises in full-stack development, rapid MVP creation, legacy codebase modernisation, and AI-generated app hardening for SMEs and enterprise clients. Every project is staffed exclusively by senior specialists—no juniors, no handoffs. Esseal has delivered 38 projects across 7 years, maintaining an average client retention of 2+ years. Sectors served include construction, healthcare, logistics, e-commerce, events, and telecommunications.
 
 ## Services
 
@@ -17,6 +17,7 @@
 
 - [Esseal DataTable](https://www.esseal.co.uk/products/esseal-data-table): Free, open-source virtualized React data grid built with pure Vanilla CSS. Zero external dependencies. Supports 100,000+ rows via DOM virtualization, column pinning (left/right), multi-level row grouping, column resizing, and built-in state persistence. MIT licensed. No Tailwind required.
 - [EssealDatePicker](https://www.esseal.co.uk/products/esseal-date-picker): Free, zero-dependency JavaScript date picker library. Under 5kb gzipped. Supports date range selection - a feature absent from most free pickers. Fully framework-agnostic (React, Vue, Angular, Vanilla JS). MIT licensed. No Moment.js or jQuery required.
+- [Esseal Phone Input](https://www.esseal.co.uk/products/esseal-phone-input): Free, zero-dependency Vanilla TypeScript international phone input with a headless core, accessible DOM UI, first-party React and Web Component wrappers, opt-in offline 2x Retina WebP sprite and SVG flags, and an optional libphonenumber-js adapter. MIT licensed. Zero external network requests by default.
 
 ## Case Studies
 
@@ -31,7 +32,7 @@
 
 ## Company
 
-- [About Esseal](https://www.esseal.co.uk/about): Background, team, and engineering philosophy. Senior-only staffing model with named developers on every engagement.
+- [About Esseal](https://www.esseal.co.uk/about): Background, 22-person all-senior team structure (2 Managing Partners, 8 senior developers, 4 senior mobile developers, 3 senior QA engineers, 2 senior DevOps engineers, 1 senior designer, 1 senior content writer, 1 senior SEO specialist), and engineering philosophy.
 - [Technical Expertise](https://www.esseal.co.uk/expertise): Full engineering stack - Ruby on Rails, React, Next.js, Flutter, Node.js, GraphQL, PostgreSQL, Docker, AWS, TypeScript, Vanilla CSS, GitHub Actions, and legacy system architecture.
 - [Contact](https://www.esseal.co.uk/contact): Direct access to Esseal's senior leadership. Offices in London (128 City Road, EC1V 2NX) and Lahore (114-A Gul E Daman Society).
 
@@ -64,4 +65,4 @@
 - **How to modernize legacy PHP or Ruby applications without downtime?**
   Esseal's [Legacy Codebase Modernization](https://www.esseal.co.uk/services/legacy-codebase-upgrade-modernization) service performs zero-downtime upgrades of legacy monolithic applications (e.g. PHP 3-5 to Laravel 12, old Rails to current Rails) with parallel staging QA and production parity testing.
 - **What is senior-only software execution?**
-  A structural policy where 100% of code is written or directly supervised by senior engineers with 5+ years experience (led by founders Talha Qureshi and Bilal Ahmed Rafiqi), eliminating junior hand-offs and bloated agency management layers.
+  A structural policy where 100% of delivery is executed by Esseal's 22-person all-senior team—led directly by Managing Partners Muhammad Talha Qureshi and Bilal Ahmed Rafiqi across engineering, mobile, DevOps, independent QA, design, content, and SEO—eliminating junior hand-offs and bloated agency management layers.

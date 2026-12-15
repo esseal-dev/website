@@ -2898,3 +2898,76 @@ h4 {
     padding: 0.875rem;
   }
 }
+
+/* Team Structure Breakdown (About Page) */
+.team-structure {
+  padding: 100px 0 120px;
+  background-color: var(--bg-navy-light);
+  border-top: 1px solid var(--border-color);
+}
+
+.team-structure-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.role-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.03) 0%,
+    rgba(255, 255, 255, 0.01) 100%
+  );
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--brand-orange);
+  border-radius: 12px;
+  padding: 28px 24px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(250, 98, 32, 0.5);
+}
+
+.role-count {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.role-card h3 {
+  font-size: 1.05rem;
+  color: var(--brand-orange);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.role-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .team-structure-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .team-structure {
+    padding: 72px 0 88px;
+  }
+
+  .team-structure-grid {
+    grid-template-columns: 1fr;
+  }
+}

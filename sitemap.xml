@@ -86,7 +86,7 @@
   <!-- Products -->
   <url>
     <loc>https://www.esseal.co.uk/products/</loc>
-    <lastmod>2026-03-23</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -99,6 +99,12 @@
   <url>
     <loc>https://www.esseal.co.uk/products/esseal-date-picker</loc>
     <lastmod>2026-03-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.esseal.co.uk/products/esseal-phone-input</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
