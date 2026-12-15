@@ -804,9 +804,10 @@
 
       .install-pill span {
         min-width: 0;
-        overflow-x: auto;
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
         white-space: nowrap;
-        scrollbar-width: thin;
       }
 
       .copy-btn {
@@ -1428,7 +1429,9 @@
                 </button>
               </div>
               <div class="install-pill">
-                <span id="cmd-cdn"
+                <span
+                  id="cmd-cdn"
+                  title="https://cdn.jsdelivr.net/npm/esseal-phone-input@1.0.0/dist/esseal-phone-input.iife.js"
                   >https://cdn.jsdelivr.net/npm/esseal-phone-input@1.0.0/dist/esseal-phone-input.iife.js</span
                 >
                 <button
