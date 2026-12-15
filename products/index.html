@@ -89,12 +89,41 @@
       .product-card {
         display: flex;
         flex-direction: column;
+        align-items: stretch;
+        text-align: left;
+      }
+      .product-card .card-icon {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        height: 40px;
+        margin-bottom: 1rem;
+      }
+      .product-card .tech-list {
+        width: 100%;
+        gap: 0;
+      }
+      .product-card .tech-list li {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+        font-size: 0.92rem;
+        text-align: right;
+      }
+      .product-card .tech-list li strong {
+        width: auto;
+        flex-shrink: 0;
+        text-align: left;
+        margin-bottom: 0;
       }
       .product-card .card-footer {
+        width: 100%;
         margin-top: auto;
         padding-top: 1.5rem;
       }
       .product-card .btn-secondary {
+        display: block;
         width: 100%;
         text-align: center;
         padding: 10px 20px;
@@ -293,7 +322,7 @@
                 "
               >
                 <li><strong>Stack:</strong> Vanilla TS, React, Web Component</li>
-                <li><strong>Styling:</strong> Pure Vanilla CSS (--epi-*)</li>
+                <li><strong>Styling:</strong> Pure Vanilla CSS</li>
               </ul>
               <div class="card-footer">
                 <a href="/products/esseal-phone-input" class="btn-secondary"
