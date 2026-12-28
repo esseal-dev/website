@@ -1484,7 +1484,9 @@ h4 {
   box-shadow: 0 10px 30px -10px rgba(250, 98, 32, 0.1);
 }
 .card-icon {
-  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  color: var(--brand-orange);
   margin-bottom: 1.5rem;
 }
 .hover-glow h3 {
