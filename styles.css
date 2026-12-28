@@ -1326,18 +1326,21 @@ h4 {
   transform: translateY(-4px);
 }
 
-/* Target the link inside the service card h3 */
+/* Target the link inside the service card h2/h3 */
+.service-card h2 a,
 .service-card h3 a {
-  color: inherit; /* Inherits the color from the H3 or parent */
+  color: inherit; /* Inherits the color from the H2/H3 or parent */
   text-decoration: none; /* Removes the default underline */
 }
 
 /* Ensure it stays consistent when visited or hovered */
+.service-card h2 a:visited,
 .service-card h3 a:visited {
   color: inherit;
 }
 
 /* If you want the title to change color on hover to match your brand */
+.service-card:hover h2 a,
 .service-card:hover h3 a {
   color: var(--brand-orange);
   transition: color 0.3s ease;
@@ -2631,7 +2634,7 @@ h4 {
    One accent only (orange). Variants differentiate by border weight
    and label treatment, never by hue. */
 .content-callout {
-  background: var(--blog-panel);
+  background: var(--blog-panel, var(--card-bg));
   border-left: 4px solid var(--brand-orange);
   padding: 2rem;
   border-radius: 0 8px 8px 0;
@@ -2648,6 +2651,20 @@ h4 {
   font-size: 1.25rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+}
+
+.content-callout ul {
+  margin: 1rem 0 0;
+  padding-left: 1.5rem;
+  list-style: disc;
+}
+
+.content-callout li {
+  margin-bottom: 0.65rem;
+}
+
+.content-callout li:last-child {
+  margin-bottom: 0;
 }
 
 /* Centred panel variant (CTA / pull-quote) */

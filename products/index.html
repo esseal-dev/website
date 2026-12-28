@@ -42,46 +42,50 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ItemList",
+        "@type": "CollectionPage",
         "name": "Esseal Software Products & Components",
         "description": "A collection of premium UI components and enterprise management systems built by Esseal.",
-        "itemListElement": [
-          {
-            "@type": "SoftwareApplication",
-            "position": 1,
-            "name": "Esseal Data Table",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "Any"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "position": 2,
-            "name": "Esseal Date Picker",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "Any"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "position": 3,
-            "name": "Esseal Phone Input",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "Any"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "position": 4,
-            "name": "Esseal Project Manager",
-            "applicationCategory": "BusinessApplication",
-            "operatingSystem": "Web"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "position": 5,
-            "name": "Esseal IMS",
-            "applicationCategory": "BusinessApplication",
-            "operatingSystem": "Web"
-          }
-        ]
+        "url": "https://www.esseal.co.uk/products/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Esseal",
+          "url": "https://www.esseal.co.uk"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Esseal Data Table",
+              "url": "https://www.esseal.co.uk/products/esseal-data-table"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Esseal Date Picker",
+              "url": "https://www.esseal.co.uk/products/esseal-date-picker"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Esseal Phone Input",
+              "url": "https://www.esseal.co.uk/products/esseal-phone-input"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Esseal Project Manager",
+              "url": "https://www.esseal.co.uk/products/#esseal-project-manager"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Esseal IMS",
+              "url": "https://www.esseal.co.uk/products/#esseal-ims"
+            }
+          ]
+        }
       }
     </script>
     <style>
@@ -347,7 +351,7 @@
 
           <div class="grid-2-col mt-4">
             <!-- Esseal Project Manager -->
-            <div class="service-card hover-glow product-card">
+            <div id="esseal-project-manager" class="service-card hover-glow product-card">
               <div class="card-icon">🎯</div>
               <h3>
                 Esseal Project Manager
@@ -384,7 +388,7 @@
             </div>
 
             <!-- Esseal IMS -->
-            <div class="service-card hover-glow product-card">
+            <div id="esseal-ims" class="service-card hover-glow product-card">
               <div class="card-icon">📦</div>
               <h3>
                 Esseal IMS <span class="badge-free">Free to Self-Host</span>
